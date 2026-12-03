@@ -1,0 +1,133 @@
+/* Themes styles. Text and palette accents use separate roles. */
+
+:root {
+  --focus: #778da9;
+  --control-border: #778da9;
+  --nav-marker: #778da9;
+  --button-bg: #415a77;
+  --button-text: #ffffff;
+  --button-hover: #2d3142;
+  --bg: #1e1e24;
+  --sidebar: #2d3142;
+  --text: #ffffff;
+  --muted: #ffffff;
+  --line: color-mix(in srgb, #415a77 65%, #1e1e24);
+  --accent: #ffffff;
+  --accent-soft: #2d3142;
+  --panel: #2d3142;
+  --card: #2d3142;
+  --shadow: #1e1e24;
+  --surface: #2d3142;
+  --badge: #1e1e24;
+  --nav-bg: #415a77;
+  --nav-ink: #ffffff;
+  --tile-lilac: #2d3142;
+  --tile-peach: #2d3142;
+  --tile-mint: #415a77;
+  --art-ink: #1e1e24;
+  --art-deep: #415a77;
+  --art-mid: #415a77;
+  --art-soft: #778da9;
+  --art-light: #fdfffc;
+  --art-detail: #778da9;
+  color-scheme: dark;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+}
+
+:root[data-theme=blue] {
+  --focus: #0077b6;
+  --control-border: #0077b6;
+  --nav-marker: #0077b6;
+  --button-bg: #023e8a;
+  --button-text: #ffffff;
+  --button-hover: #03045e;
+  --bg: color-mix(in srgb, #caf0f8 24%, white);
+  --sidebar: #023e8a;
+  --text: #000000;
+  --muted: #000000;
+  --line: color-mix(in srgb, #0077b6 35%, white);
+  --accent: #000000;
+  --accent-soft: #caf0f8;
+  --nav-bg: #ade8f4;
+  --nav-ink: #000000;
+  --panel: #caf0f8;
+  --card: color-mix(in srgb, #caf0f8 40%, white);
+  --surface: color-mix(in srgb, #caf0f8 60%, white);
+  --badge: #caf0f8;
+  --shadow: #023e8a;
+  --tile-lilac: #ade8f4;
+  --tile-peach: #caf0f8;
+  --tile-mint: #90e0ef;
+  --art-ink: #03045e;
+  --art-deep: #023e8a;
+  --art-mid: #0077b6;
+  --art-soft: #48cae4;
+  --art-light: #caf0f8;
+  --art-detail: #0096c7;
+  color-scheme: light;
+}
+
+:root[data-theme=brown] {
+  --focus: #9c6644;
+  --control-border: #9c6644;
+  --nav-marker: #ddb892;
+  --button-bg: #7f5539;
+  --button-text: #ffffff;
+  --button-hover: #9c6644;
+  --bg: #ede0d4;
+  --sidebar: #e6ccb2;
+  --text: #000000;
+  --muted: #000000;
+  --line: #b08968;
+  --accent: #000000;
+  --accent-soft: #ddb892;
+  --nav-bg: #7f5539;
+  --nav-ink: #ffffff;
+  --panel: #ddb892;
+  --card: #e6ccb2;
+  --surface: #e6ccb2;
+  --badge: #ddb892;
+  --shadow: #9c6644;
+  --tile-lilac: #e6ccb2;
+  --tile-peach: #ddb892;
+  --tile-mint: #b08968;
+  --art-ink: #7f5539;
+  --art-deep: #9c6644;
+  --art-mid: #b08968;
+  --art-soft: #ddb892;
+  --art-light: #ede0d4;
+  --art-detail: #e6ccb2;
+  color-scheme: light;
+}
+
+:root:not([data-theme=brown]) .tile {
+  border: 1px solid var(--line);
+}
+
+:root:not([data-theme=brown]) .about {
+  background: transparent;
+  padding-inline: 0;
+}
+
+:root[data-theme=blue] .sidebar {
+  --text: #ffffff;
+  --muted: #ffffff;
+  --accent: #ffffff;
+  --accent-soft: #03045e;
+  --nav-bg: #caf0f8;
+  --nav-ink: #000000;
+  --line: #0077b6;
+  --focus: #90e0ef;
+  color: var(--text);
+}
+
+:root[data-theme=blue] .tag {
+  background: #023e8a;
+  border-color: #023e8a;
+  color: #ffffff;
+}
+
+:root[data-theme=blue] .project {
+  border-top: 3px solid #0077b6;
+}

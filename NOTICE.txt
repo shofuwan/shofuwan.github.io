@@ -1,0 +1,9 @@
+License scope
+
+The MIT License in LICENSE applies to the website's source code, including
+its HTML structure, CSS, JavaScript, and illustrations created through code.
+
+Photographs and original written portfolio content are excluded from the
+MIT License. Their respective rights holders retain all rights. No license
+to reuse these materials or to use personal names or likenesses is granted
+by the software license.

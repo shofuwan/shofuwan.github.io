@@ -1,0 +1,237 @@
+/* Sidebar styles. Text and palette accents use separate roles. */
+
+.sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 255px;
+  padding: 43px 28px 28px;
+  background: var(--sidebar);
+  border-right: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+}
+
+.wordmark {
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -.04em;
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  align-items: start;
+  gap: 8px;
+  line-height: 1.2;
+}
+
+.brand-name {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.mandarin-name {
+  padding: 2px 0;
+  border: 0;
+  border-bottom: 1px dotted var(--focus);
+  background: transparent;
+  color: var(--text);
+  font-size: .875rem;
+  font-weight: 400;
+  letter-spacing: .24em;
+  line-height: 1.5;
+}
+
+.pronunciation {
+  grid-column: 1 / -1;
+  justify-self: start;
+  position: relative;
+  max-width: 100%;
+}
+
+.name-tooltip {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 10;
+  padding: 8px 12px;
+  border: 1px solid var(--control-border);
+  border-radius: 8px;
+  background: var(--button-bg);
+  color: var(--button-text);
+  font-size: .875rem;
+  font-weight: 500;
+  letter-spacing: normal;
+  line-height: 1.5;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px #0002;
+}
+
+.name-tooltip::before {
+  content: '';
+  position: absolute;
+  left: 16px;
+  top: -5px;
+  width: 8px;
+  height: 8px;
+  background: var(--button-bg);
+  border-top: 1px solid var(--control-border);
+  border-left: 1px solid var(--control-border);
+  transform: rotate(45deg);
+}
+
+.asterisk {
+  color: var(--accent);
+  font-size: 1.5rem;
+  line-height: 1;
+  margin-top: 4px;
+}
+
+.sidebar-intro {
+  font-size: .875rem;
+  margin-top: 17px;
+  line-height: 1.8;
+}
+
+.sidebar nav {
+  display: grid;
+  gap: 5px;
+  margin-top: 35px;
+}
+
+.sidebar nav a {
+  padding: 9px 12px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-radius: 6px;
+  font-size: .94rem;
+  font-weight: 550;
+}
+
+.sidebar nav a>span {
+  width: 20px;
+  text-align: center;
+  font-size: 1.35rem;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.sidebar nav a:hover {
+  background: var(--accent-soft);
+}
+
+.sidebar nav a.active {
+  background: var(--nav-bg);
+  color: var(--nav-ink);
+}
+
+nav small {
+  font-size: .75rem;
+  margin-left: auto;
+  opacity: 1;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding-top: 45px;
+}
+
+.small-label {
+  font-size: .65rem;
+  letter-spacing: .1em;
+  font-weight: 650;
+}
+
+.preferences {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  margin-top: 14px;
+}
+
+.preferences button {
+  border: 0;
+}
+
+.sidebar-foot {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  margin-top: 25px;
+  font-size: .75rem;
+  line-height: 1.9;
+}
+
+.sidebar {
+  width: 248px;
+  left: max(0px, calc((100vw - 1200px) / 2));
+  height: 100dvh;
+  padding: 32px 24px 24px;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  z-index: 5;
+}
+
+.sidebar > * {
+  flex-shrink: 0;
+  min-width: 0;
+}
+
+.sidebar nav {
+  margin-top: 28px;
+}
+
+.sidebar nav a {
+  min-height: 44px;
+}
+
+.sidebar nav a > span {
+  flex: 0 0 20px;
+}
+
+.sidebar-bottom {
+  padding-top: 32px;
+}
+
+.small-label {
+  font-size: .75rem;
+  letter-spacing: .045em;
+}
+
+.preferences {
+  display: grid;
+  grid-template-columns: repeat(3, 36px);
+  gap: 10px;
+  justify-content: start;
+}
+
+.preferences .theme-choice {
+  width: 36px;
+  height: 36px;
+  border: 10px solid var(--sidebar);
+}
+
+.preferences .theme-choice.selected {
+  outline: 2px solid var(--focus);
+  outline-offset: 0;
+}
+
+.theme-choice {
+  padding: 0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.theme-choice[data-palette=dark] {
+  background: #415a77;
+}
+
+.theme-choice[data-palette=blue] {
+  background: #00b4d8;
+}
+
+.theme-choice[data-palette=brown] {
+  background: #9c6644;
+}
+
+.sidebar nav a.active {
+  box-shadow: inset 3px 0 var(--nav-marker);
+}

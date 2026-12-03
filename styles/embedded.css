@@ -1,0 +1,73 @@
+/* Embedded C stream behind a code-drawn microcontroller package. */
+.embedded-art {
+  position: relative;
+  height: 210px;
+  isolation: isolate;
+  color: var(--text);
+}
+.firmware-background {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  opacity: .62;
+  mask-image: linear-gradient(transparent, #000 12%, #000 88%, transparent);
+}
+.firmware-scroll {
+  width: max-content;
+  min-width: 100%;
+  animation: firmware-scroll 28s linear infinite;
+  animation-play-state: paused;
+}
+.embedded-art[data-running="true"] .firmware-scroll { animation-play-state: running; }
+.firmware-scroll pre {
+  margin: 0;
+  padding: 0 14px 18px;
+  white-space: pre;
+  text-align: left;
+  tab-size: 2;
+}
+.firmware-scroll pre, .firmware-scroll code {
+  font-family: "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.8;
+  letter-spacing: 0;
+  color: var(--text);
+}
+.mcu-chip {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 86px;
+  height: 86px;
+  border: 2px solid var(--art-soft);
+  border-radius: 5px;
+  background: var(--art-ink);
+  box-shadow: 0 0 0 7px color-mix(in srgb, var(--panel) 75%, transparent), 5px 8px 18px #0004;
+}
+.mcu-chip::before, .mcu-chip::after, .chip-side-pins {
+  content: '';
+  position: absolute;
+  background: var(--art-soft);
+}
+.mcu-chip::before, .mcu-chip::after {
+  left: 8px;
+  width: 6px;
+  height: 10px;
+  box-shadow: 10px 0 var(--art-soft), 20px 0 var(--art-soft), 30px 0 var(--art-soft), 40px 0 var(--art-soft), 50px 0 var(--art-soft), 60px 0 var(--art-soft);
+}
+.mcu-chip::before { top: -11px; }
+.mcu-chip::after { bottom: -11px; }
+.chip-side-pins {
+  top: 8px;
+  width: 10px;
+  height: 6px;
+  box-shadow: 0 10px var(--art-soft), 0 20px var(--art-soft), 0 30px var(--art-soft), 0 40px var(--art-soft), 0 50px var(--art-soft), 0 60px var(--art-soft);
+}
+.chip-pins-left { left: -11px; }
+.chip-pins-right { right: -11px; }
+.chip-pin-one { position: absolute; top: 7px; left: 7px; width: 4px; height: 4px; border-radius: 50%; background: #ffffff; }
+.chip-label { text-align: center; font: 600 18px/1.5 ui-monospace, Consolas, monospace; color: #ffffff; }
+.chip-label span { display: block; font-size: 9px; font-weight: 400; letter-spacing: .04em; }
+@keyframes firmware-scroll { to { transform: translateY(-50%); } }

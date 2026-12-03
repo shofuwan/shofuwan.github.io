@@ -1,0 +1,66 @@
+/* Dialog styles. Text and palette accents use separate roles. */
+
+dialog {
+  width: min(620px,calc(100% - 32px));
+  padding: 35px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--text);
+  box-shadow: 0 24px 90px var(--shadow);
+}
+
+dialog::backdrop {
+  background: var(--shadow);
+  backdrop-filter: blur(5px);
+}
+
+dialog form {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 15px;
+}
+
+.close {
+  border: 1px solid var(--control-border);
+  background: var(--button-bg);
+  color: var(--button-text);
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: .875rem;
+  font-weight: 600;
+}
+
+.close:hover {
+  background: var(--button-hover);
+}
+
+.close:active {
+  transform: translateY(1px);
+}
+
+dialog h2 {
+  margin: 18px 0 20px;
+  font-size: 2rem;
+}
+
+dialog p {
+  margin-block: 15px;
+}
+
+.dialog-note {
+  font-size: .75rem;
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+}
+
+.dialog-note {
+  background: var(--surface);
+  padding: 12px;
+  border-radius: 4px;
+}
+
+dialog::backdrop {
+  background: color-mix(in srgb, var(--art-ink) 65%, transparent);
+}

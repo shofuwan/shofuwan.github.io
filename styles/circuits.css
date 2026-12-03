@@ -1,0 +1,36 @@
+/* Engineering illustrations, drawn with inline SVG and animated by native JS. */
+.circuit-art {
+  height: 210px;
+  padding: 6px;
+  color: var(--text);
+}
+.circuit-svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.circuit-wire, .gate-body {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.gate-body, .mos-bubble { fill: var(--bg); stroke: currentColor; stroke-width: 1.7; }
+.circuit-junction { fill: currentColor; }
+.circuit-label, .gate-label, .logic-status {
+  fill: currentColor;
+  font: 13px ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+.gate-label { font-size: 12px; }
+.logic-status { font-size: 13px; }
+.wave-axis { fill: none; stroke: var(--control-border); stroke-width: .7; stroke-dasharray: 2 3; }
+.circuit-wave { fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.wave-input { stroke: var(--control-border); }
+.wave-output { stroke: currentColor; }
+.logic-wire { fill: none; stroke: var(--art-soft); stroke-width: 1.5; opacity: .45; }
+.logic-wire[data-active="1"] { stroke: currentColor; opacity: 1; stroke-width: 2; }
+.logic-junction { fill: var(--art-soft); }
+.logic-junction[data-active="1"] { fill: currentColor; }
+.led-halo { fill: #67da9a; opacity: 0; }
+.led-lens { fill: var(--bg); stroke: currentColor; stroke-width: 1.5; }
+.led-highlight { fill: none; stroke: #ffffff; stroke-width: 2; opacity: 0; }
+.logic-led[data-active="1"] .led-lens { fill: #67da9a; stroke: #174e30; }
+.logic-led[data-active="1"] .led-halo { opacity: .22; }
+.logic-led[data-active="1"] .led-highlight { opacity: .85; }
